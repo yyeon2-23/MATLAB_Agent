@@ -1,0 +1,27 @@
+.venv/
+.runtime/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+knowledge/index.json
+logs/
+training/checkpoints/
+training/.venv/
+training/corpus/
+training/web_corpus/
+
+# MATLAB R2026a documentation import (over GitHub's 100 MB limit; MathWorks content)
+knowledge/r2026a/documentation.sqlite3
+knowledge/r2026a/documents.csv
+
+# Course-derived material (exam solutions, submissions, transcripts) - keep local only
+knowledge/course/
+training/course_sft.jsonl
+training/course_sft.approved.jsonl
+evaluation/corpus.json
+evaluation/source_inventory.json
+evaluation/assets.json
+evaluation/grader_bounds_fixture.json
+evaluation/data/

@@ -1,0 +1,9 @@
+FROM ./.runtime/models/blobs/sha256-2fde00ce69dd4899c70d020845e2638353015bba0fdf161b3eb965f2bca4464e
+TEMPLATE """{{- range .Messages }}<|im_start|>{{ .Role }}
+{{ .Content }}<|im_end|>
+{{ end }}<|im_start|>assistant
+"""
+PARAMETER stop <|im_end|>
+PARAMETER stop <|im_start|>
+PARAMETER num_ctx 4096
+PARAMETER temperature 0

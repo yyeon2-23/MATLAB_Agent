@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "matlab-local-agent"
+version = "0.1.0"
+description = "Windows 로컬 MATLAB 학습 보조 앱"
+requires-python = ">=3.11"
+dependencies = ["PySide6-Essentials==6.12.0", "pypdf==6.20.1", "psutil==7.2.2", "tokenizers==0.23.3", "comtypes==1.4.16; sys_platform == 'win32'"]
+
+[project.scripts]
+matlab-agent = "matlab_agent.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["matlab_agent*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
