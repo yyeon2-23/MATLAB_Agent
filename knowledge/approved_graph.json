@@ -1,0 +1,112 @@
+[
+  {
+    "subject": "src-479f33d7d0a9df0a:page:1:0:0",
+    "predicate": "mentions",
+    "object": "Function:alexnet",
+    "source_id": "src-479f33d7d0a9df0a",
+    "location": "page:1",
+    "review_status": "approved",
+    "context": "legacy",
+    "reviewer": "implementation_review",
+    "review_note": "해당 페이지의 함수 언급을 원문과 대조; 의존/정답 관계 아님"
+  },
+  {
+    "subject": "src-479f33d7d0a9df0a:page:4:0:0",
+    "predicate": "mentions",
+    "object": "Function:imageDatastore",
+    "source_id": "src-479f33d7d0a9df0a",
+    "location": "page:4",
+    "review_status": "approved",
+    "context": "legacy",
+    "reviewer": "implementation_review",
+    "review_note": "해당 페이지의 함수 언급을 원문과 대조; 의존/정답 관계 아님"
+  },
+  {
+    "subject": "src-479f33d7d0a9df0a:page:4:0:0",
+    "predicate": "mentions",
+    "object": "Function:augmentedImageDatastore",
+    "source_id": "src-479f33d7d0a9df0a",
+    "location": "page:4",
+    "review_status": "approved",
+    "context": "legacy",
+    "reviewer": "implementation_review",
+    "review_note": "해당 페이지의 함수 언급을 원문과 대조; 의존/정답 관계 아님"
+  },
+  {
+    "subject": "src-479f33d7d0a9df0a:page:4:0:0",
+    "predicate": "mentions",
+    "object": "Function:classify",
+    "source_id": "src-479f33d7d0a9df0a",
+    "location": "page:4",
+    "review_status": "approved",
+    "context": "legacy",
+    "reviewer": "implementation_review",
+    "review_note": "해당 페이지의 함수 언급을 원문과 대조; 의존/정답 관계 아님"
+  },
+  {
+    "subject": "src-479f33d7d0a9df0a:page:7:0:0",
+    "predicate": "mentions",
+    "object": "Function:imageDatastore",
+    "source_id": "src-479f33d7d0a9df0a",
+    "location": "page:7",
+    "review_status": "approved",
+    "context": "legacy",
+    "reviewer": "implementation_review",
+    "review_note": "해당 페이지의 함수 언급을 원문과 대조; 의존/정답 관계 아님"
+  },
+  {
+    "subject": "src-479f33d7d0a9df0a:page:7:0:0",
+    "predicate": "mentions",
+    "object": "Function:splitEachLabel",
+    "source_id": "src-479f33d7d0a9df0a",
+    "location": "page:7",
+    "review_status": "approved",
+    "context": "legacy",
+    "reviewer": "implementation_review",
+    "review_note": "해당 페이지의 함수 언급을 원문과 대조; 의존/정답 관계 아님"
+  },
+  {
+    "subject": "src-479f33d7d0a9df0a:page:8:0:0",
+    "predicate": "mentions",
+    "object": "Function:trainingOptions",
+    "source_id": "src-479f33d7d0a9df0a",
+    "location": "page:8",
+    "review_status": "approved",
+    "context": "legacy",
+    "reviewer": "implementation_review",
+    "review_note": "해당 페이지의 함수 언급을 원문과 대조; 의존/정답 관계 아님"
+  },
+  {
+    "subject": "src-479f33d7d0a9df0a:page:9:0:0",
+    "predicate": "mentions",
+    "object": "Function:trainNetwork",
+    "source_id": "src-479f33d7d0a9df0a",
+    "location": "page:9",
+    "review_status": "approved",
+    "context": "legacy",
+    "reviewer": "implementation_review",
+    "review_note": "해당 페이지의 함수 언급을 원문과 대조; 의존/정답 관계 아님"
+  },
+  {
+    "subject": "src-479f33d7d0a9df0a:page:9:0:0",
+    "predicate": "mentions",
+    "object": "Function:classify",
+    "source_id": "src-479f33d7d0a9df0a",
+    "location": "page:9",
+    "review_status": "approved",
+    "context": "legacy",
+    "reviewer": "implementation_review",
+    "review_note": "해당 페이지의 함수 언급을 원문과 대조; 의존/정답 관계 아님"
+  },
+  {
+    "subject": "src-479f33d7d0a9df0a:page:9:0:1400",
+    "predicate": "mentions",
+    "object": "Function:trainNetwork",
+    "source_id": "src-479f33d7d0a9df0a",
+    "location": "page:9",
+    "review_status": "approved",
+    "context": "legacy",
+    "reviewer": "implementation_review",
+    "review_note": "해당 페이지의 함수 언급을 원문과 대조; 의존/정답 관계 아님"
+  }
+]

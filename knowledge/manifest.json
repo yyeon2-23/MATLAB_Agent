@@ -1,0 +1,32 @@
+[
+  {
+    "source_id": "src-479f33d7d0a9df0a",
+    "path": "C:\\Users\\clara\\Downloads\\2026인공지능\\1 Transfer Learning.pdf",
+    "sha256": "479f33d7d0a9df0a3d9af39d160ee08771d45797c8eb7b957b24c82b10eb5b48",
+    "release": null,
+    "toolbox": [
+      "Deep Learning Toolbox",
+      "Image Processing Toolbox"
+    ],
+    "review_status": "reviewed_with_caveats",
+    "retrieval_allowed": true,
+    "training_allowed": false,
+    "kind": "learning_material",
+    "split": "reference"
+  },
+  {
+    "source_id": "src-891c34b1af1790b0",
+    "path": "C:\\Users\\clara\\Downloads\\2026인공지능\\week2_1TransferLearning1_template.m",
+    "sha256": "891c34b1af1790b0d8be7e0576dfad7469089f67ab05e00834b1da3c0b51bb25",
+    "release": null,
+    "toolbox": [
+      "Deep Learning Toolbox",
+      "Image Processing Toolbox"
+    ],
+    "review_status": "reviewed_with_caveats",
+    "retrieval_allowed": true,
+    "training_allowed": false,
+    "kind": "learning_material",
+    "split": "reference"
+  }
+]

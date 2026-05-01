@@ -1,0 +1,4 @@
+3.2. Augment data (3)
+Resize the dataset for transfer learning.
+Resize the images to 110 x 110.
+For an optional input argument, input "gray2rgb" for "ColorPreprocessing" option.
