@@ -1,0 +1,1 @@
+MATLAB R2026a. Current folder contains petImages/Lucy. Create imdsLucy using imageDatastore for that folder, IncludeSubfolders true, LabelSource foldernames. Create augLucy using augmentedImageDatastore with output size [227 227] and ColorPreprocessing gray2rgb. Do not train or display anything.

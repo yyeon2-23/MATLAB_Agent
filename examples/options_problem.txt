@@ -1,0 +1,1 @@
+Use MATLAB R2026a. Create opts using trainingOptions with solver sgdm, InitialLearnRate = 0.0001 and MaxEpochs = 3. Set ExecutionEnvironment to cpu. Do not train a network.
