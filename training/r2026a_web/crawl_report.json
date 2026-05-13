@@ -1,0 +1,7 @@
+{
+  "collected": 0,
+  "documents": [],
+  "status": "blocked",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "raw_document_training": false
+}

@@ -1,0 +1,17 @@
+{
+  "torch": "2.8.0+cu128",
+  "cuda_runtime": "12.8",
+  "bitsandbytes": "0.49.2",
+  "cuda_available": true,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "capability": [
+    8,
+    9
+  ],
+  "bf16": true,
+  "status": "passed",
+  "loss": 0.6934832334518433,
+  "optimizer_updated": true,
+  "peak_allocated": 17913344,
+  "peak_reserved": 23068672
+}
