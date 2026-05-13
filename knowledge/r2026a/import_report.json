@@ -1,0 +1,31 @@
+{
+  "release": "R2026a",
+  "docroot": "C:\\Program Files\\MATLAB\\R2026a\\help",
+  "manifest_sha256": "d168c7a69c31e75c052ca5fcdadd85cfa1a4abd50cfef16bf386c701a205549c",
+  "counts": {
+    "catalog_files": 91,
+    "html_seen": 554,
+    "html_skipped": 554,
+    "reference_files": 136,
+    "reference_items": 40681,
+    "reference_syntaxes": 72877,
+    "reference_argument_records": 284106,
+    "reference_example_links": 57881,
+    "reference_rejected_targets": 0,
+    "api_catalog": 21364,
+    "local_reference": 478421,
+    "full_document_pages": 0,
+    "ontology_edges": 535783,
+    "ontology_nodes": 262713,
+    "reference_unique_pages": 34801
+  },
+  "status": "local_reference",
+  "full_documentation_complete": false,
+  "training_started": false,
+  "raw_document_training": false,
+  "products_with_catalog": 91,
+  "documentation_source": "installed_R2026a_help",
+  "coverage_note": "Local reference summaries, syntax and argument metadata; example links do not contain full example bodies.",
+  "next_step": "Use installed reference data for RAG and verified coding examples; optional full HTML docs only for missing detail.",
+  "local_reference_import_complete": true
+}

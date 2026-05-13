@@ -1,0 +1,38 @@
+[
+  {
+    "source_id": "doc_imagedatastore",
+    "url": "https://www.mathworks.com/help/releases/R2026a/matlab/ref/matlab.io.datastore.imagedatastore.html",
+    "title": "ImageDatastore",
+    "section": "LabelSource, Files, Labels, ReadSize",
+    "toolbox": "MATLAB",
+    "required_symbols": ["imageDatastore", "LabelSource", "foldernames", "Labels", "Files", "ReadSize"],
+    "text": "폴더 경로로 imageDatastore를 만들 수 있다. 하위 폴더까지 포함하려면 IncludeSubfolders=true를 지정한다. 폴더 이름을 레이블로 쓰는 LabelSource 값은 foldernames이다. 파일 경로 목록은 Files, 레이블 벡터는 Labels에 저장된다. ReadSize는 한 번 읽을 최대 이미지 수이며 양의 정수이다."
+  },
+  {
+    "source_id": "doc_augmented",
+    "url": "https://www.mathworks.com/help/releases/R2026a/deeplearning/ref/augmentedimagedatastore.html",
+    "title": "augmentedImageDatastore",
+    "section": "outputSize, imds, ColorPreprocessing",
+    "toolbox": "Deep Learning Toolbox",
+    "required_symbols": ["augmentedImageDatastore", "outputSize", "ColorPreprocessing", "gray2rgb", "rgb2gray"],
+    "text": "augmentedImageDatastore의 앞 두 인수는 출력 높이·너비 벡터와 입력 datastore이다. ColorPreprocessing에는 gray2rgb 또는 rgb2gray 등을 지정한다. 단순 크기 변경은 OutputSize로 확인할 수 있다. 출력 크기를 알 수 없다면 임의의 네트워크 입력 크기를 가정하지 않는다."
+  },
+  {
+    "source_id": "doc_options",
+    "url": "https://www.mathworks.com/help/releases/R2026a/deeplearning/ref/trainingoptions.html",
+    "title": "trainingOptions",
+    "section": "solverName, InitialLearnRate, MaxEpochs, MiniBatchSize",
+    "toolbox": "Deep Learning Toolbox",
+    "required_symbols": ["trainingOptions", "sgdm", "InitialLearnRate", "MaxEpochs", "MiniBatchSize"],
+    "text": "trainingOptions는 solver와 이름-값 옵션으로 학습 설정 객체를 만든다. sgdm은 모멘텀 SGD solver이다. InitialLearnRate, MaxEpochs, MiniBatchSize로 초기 학습률, 최대 epoch 수, minibatch 크기를 지정한다. 문제에서 주어진 값과 변수명을 그대로 유지한다. 옵션 객체 생성 자체는 신경망 학습을 실행하지 않는다."
+  },
+  {
+    "source_id": "doc_split",
+    "url": "https://www.mathworks.com/help/releases/R2026a/matlab/ref/matlab.io.datastore.imagedatastore.spliteachlabel.html",
+    "title": "splitEachLabel",
+    "section": "proportion, randomized",
+    "toolbox": "MATLAB",
+    "required_symbols": ["splitEachLabel", "randomized"],
+    "text": "splitEachLabel에 0과 1 사이 비율을 주면 각 레이블의 이미지 일부를 첫 datastore에 배정하고 나머지를 두 번째에 배정한다. randomized 옵션은 각 레이블 안에서 무작위로 배정하도록 한다. 분리 개수는 설치된 릴리스에서 확인한다."
+  }
+]
