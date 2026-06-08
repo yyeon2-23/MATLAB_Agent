@@ -1,0 +1,33 @@
+{
+  "frozen_sha256": "f5d87796f3f9f651b0ee8946dd6baec2df2a86ebf6e930a60557ad9465519f0f",
+  "frozen_utc": "2026-10-19T13:29:31.411285+00:00",
+  "eligible_ids": [
+    "class_tally",
+    "top_two",
+    "channel_center",
+    "unit_range",
+    "center_window",
+    "confident_rows",
+    "share_column",
+    "struct_fields",
+    "sequence_steps",
+    "one_hot",
+    "recall_one",
+    "layer_index",
+    "named_swap",
+    "freeze_layer",
+    "adam_regularized",
+    "index_split",
+    "mask_upsample",
+    "gray_batch",
+    "small_boxes",
+    "box_iou",
+    "percent_title",
+    "spectrum_peak",
+    "signal_frames",
+    "stored_names_list"
+  ],
+  "excluded": [],
+  "reason": "Eligibility based solely on execution of prewritten reference fixtures, before baseline generation and before any production change of this cycle.",
+  "production_build_at_freeze": "2026-10-19-conventions3"
+}

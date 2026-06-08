@@ -1,0 +1,33 @@
+{
+  "frozen_sha256": "daddfcf7f008004690713c70c53505da94b6e4dfe8a8cf8fb5aa727084d98098",
+  "frozen_utc": "2026-10-19T09:57:47.957073+00:00",
+  "eligible_ids": [
+    "category_list",
+    "empty_category",
+    "decode_with_reference",
+    "plane_type",
+    "activation_gray",
+    "stacked_frames",
+    "per_channel_conv",
+    "gray_smooth",
+    "box_columns",
+    "box_store",
+    "categorical_annotation",
+    "score_captions",
+    "path_parts",
+    "rebase_files",
+    "best_detection",
+    "head_resize",
+    "validation_options",
+    "mixed_orientation",
+    "titled_plot",
+    "stft_db",
+    "fixed_length",
+    "label_filter",
+    "rgb_channels_view",
+    "filter_tiles"
+  ],
+  "excluded": [],
+  "reason": "Eligibility based solely on execution of prewritten reference fixtures, before baseline generation and before any production change of this cycle.",
+  "production_build_at_freeze": "2026-10-19-grounded-thinking2"
+}

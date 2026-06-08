@@ -1,0 +1,23 @@
+{
+  "frozen_sha256": "deed173736bcd8f4e038f2ab9b6bdcbe9911417908906b1978e48fdb8d0cc910",
+  "eligible_ids": [
+    "image_axes",
+    "variable_time",
+    "stable_pairs",
+    "box_rows",
+    "filter_axis",
+    "resize_plane",
+    "actual_name",
+    "bounded_epochs",
+    "validation_pair",
+    "label_alignment",
+    "class_order",
+    "cell_annotations",
+    "complex_magnitude",
+    "mat_struct",
+    "named_struct"
+  ],
+  "excluded": {
+    "table_boxes": "Reference self-check failed before development: table VariableNames used a cell of strings, not a string array/cell of character vectors. Excluded from both conditions, independently of model outputs."
+  }
+}

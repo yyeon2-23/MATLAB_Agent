@@ -1,0 +1,14 @@
+{
+  "assignment1": "Images/ has 5 class folders: Pizza, Hot Dog, Ice Cream, French Fries, Chocolate Cake.",
+  "assignment2": "dataAssignment2.mat contains xTrain uint8 [32 32 3 50000], xTest uint8 [32 32 3 10000], yTrain and yTest categorical labels.",
+  "assignment3": "detector.mat contains detector (fasterRCNNObjectDetector); assignment3_testImage.JPG is the test image.",
+  "assignment4": "classify3InstrumentsData_SequenceLength.mat: XTrain cell [380 1], XTest cell [90 1]; each recording is channels x time, 1 x variable length. YTrain,YTest categorical; fs sampling rate. net1.mat/net2.mat contain provided dlnetwork objects net1/net2. Evaluate provided models as instructed; show the requested training call commented out.",
+  "week2": "harper.jpg is the single image. petImages/ has class subfolders, including Lucy. Use the actual label categories to derive the class count.",
+  "week3": "face.jpg and cnnLayerBehavior.jpg are present. The network is SqueezeNet.",
+  "week4": "satData.mat: XTrain uint8 [28 28 4 3000], XVal and XTest [28 28 4 600], YTrain,YVal,YTest categorical with six categories. Channel 4 is infrared. sunflower.jpg and roses.JPG exist.",
+  "week7": "satData.mat: XTrain uint8 [28 28 4 3000], XVal and XTest [28 28 4 600], YTrain,YVal,YTest categorical with six categories. Use XVal,YVal for validation, never XTest,YTest.",
+  "final_spectrogram": "fluteSound.mat contains flute double [1 3528] and fs scalar sampling rate. Q2_Spectrograms/ has 3 instrument class folders.",
+  "final_detection": "petGT.mat contains table petGT: imageFilename and box-label columns including Ginny. Image paths may point to the old PC; actual images are petImages/<class>/<filename>. detector.mat contains fasterRCNNObjectDetector detector. Provided scaleGT resizes an image and its boxes together to [224 224], preserving labels.",
+  "mid_transfer": "q2_data/ is the image data folder with class subfolders including squirrel.",
+  "mid_cnn": "q3_data.mat: xTrain double [28 28 1 4000], xTest double [28 28 1 1000], yTrain,yTest categorical with categories 0 through 9."
+}
